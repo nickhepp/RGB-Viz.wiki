@@ -14,6 +14,6 @@ Digital Joystick --> Raspberry Pi --> HDMI --> Screen
 * Get everyone signed up with GitHub and accessing work space
 * Get Raspberry Pi's running
 * Housing - create a housing for the Raspberry Pi and analog controller
-* Interface with analog joystick - <a href="http://www.energiazero.org/arduino_sensori/joystick_module.pdf" />Wiring diagram and code</a>
+* Interface with analog joystick [Example wiring diagram and Arduino code] (http://www.energiazero.org/arduino_sensori/joystick_module.pdf)
 
 
