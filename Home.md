@@ -6,9 +6,9 @@ Digital Joystick --> Raspberry Pi --> HDMI --> Screen
 
 ## Technologies
 * Python - programming
- * Kivy for UI
+   * Kivy for UI
 * Git - source control
- * GitHub
+   * GitHub
 
 ## Tasks
 * Get everyone signed up with GitHub and accessing work space
