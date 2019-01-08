@@ -1,12 +1,14 @@
 # Overview
 Create a tool with a simple user interface that explores color.
 
-# High Level Design
+## High Level Design
 Digital Joystick --> Raspberry Pi --> HDMI --> Screen
 
-# Technologies
-Python - programming
-Git - source control
+## Technologies
+* Python - programming
+** Kivy for UI
+* Git - source control
+** GitHub
 
 # Tasks
 * Get everyone signed up with GitHub and accessing work space
